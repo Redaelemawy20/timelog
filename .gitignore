@@ -42,3 +42,5 @@ env/
 # Django (optional, if you use these paths)
 media/
 staticfiles/
+
+.claude/skills/**/*.local.md
